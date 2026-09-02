@@ -6,6 +6,7 @@
     <static>false</static>
     <link name="base_link">
       <inertial>
+        <pose>0.02 0 0 0 0 0</pose>
         <mass>2.0</mass>
         <inertia>
           <ixx>0.02166666666666667</ixx>
@@ -17,6 +18,7 @@
         </inertia>
       </inertial>
       <gravity>true</gravity>
+      <enable_wind>true</enable_wind>
       <velocity_decay />
       <visual name="base_link_visual">
         <pose>0 0 .025 0 0 3.141592654</pose>
@@ -258,7 +260,7 @@
       <sensor name="imu_sensor" type="imu">
         <gz_frame_id>base_link</gz_frame_id>
         <always_on>1</always_on>
-        <update_rate>250</update_rate>
+        <update_rate>800</update_rate>
         <imu>
           <angular_velocity>
             <!-- Noise modeled after IIM42653 -->
